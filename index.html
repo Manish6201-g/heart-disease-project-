@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Risk Analysis</title>
+    <meta name="description"
+        content="Heart Disease Risk Analysis Dashboard presented by Loveneesh Mehra, Lovish, Manik, and Manish Kumar.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <span>Pulse<span class="highlight">Analytics</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#team">Our Team</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="pill-badge">Advanced Predictive Analytics</div>
+            <h1>Heart Disease Risk <br /><span class="text-gradient">Analysis Dashboard</span></h1>
+            <p>Comprehensive data visualization providing deep insights into cardiovascular health risk factors and
+                disease patterns.</p>
+            <a href="#dashboard" class="btn btn-primary">
+                View Dashboard <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </header>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="section-header">
+            <h2>Interactive Data <span class="highlight">Dashboard</span></h2>
+            <p>Explore the visualization below to understand key health metrics and their impact on heart disease risk.
+            </p>
+        </div>
+
+        <div class="dashboard-container">
+            <!-- Tableau Embed -->
+            <div class='tableauPlaceholder' id='viz1773075607926' style='position: relative; width: 100%;'>
+                <noscript><a href='#'><img alt='Heart Disease Risk Analysis Dashboard '
+                            src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book6_17728058945130&#47;HeartDiseaseRiskAnalysisDashboard&#47;1_rss.png'
+                            style='border: none' /></a></noscript>
+                <object class='tableauViz' style='display:none;'>
+                    <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                    <param name='embed_code_version' value='3' />
+                    <param name='site_root' value='' />
+                    <param name='name' value='Book6_17728058945130&#47;HeartDiseaseRiskAnalysisDashboard' />
+                    <param name='tabs' value='no' />
+                    <param name='toolbar' value='yes' />
+                    <param name='static_image'
+                        value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book6_17728058945130&#47;HeartDiseaseRiskAnalysisDashboard&#47;1.png' />
+                    <param name='animate_transition' value='yes' />
+                    <param name='display_static_image' value='yes' />
+                    <param name='display_spinner' value='yes' />
+                    <param name='display_overlay' value='yes' />
+                    <param name='display_count' value='yes' />
+                    <param name='language' value='en-US' />
+                </object>
+            </div>
+            <script type='text/javascript'>
+                var divElement = document.getElementById('viz1773075607926');
+                var vizElement = divElement.getElementsByTagName('object')[0];
+                if (divElement.offsetWidth > 800) { vizElement.style.width = '100%'; vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px'; }
+                else if (divElement.offsetWidth > 500) { vizElement.style.width = '100%'; vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px'; }
+                else { vizElement.style.width = '100%'; vizElement.style.height = '1677px'; }
+                var scriptElement = document.createElement('script');
+                scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);                
+            </script>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="section-header" style="margin-bottom: 3rem;">
+            <h2>Meet Our <span class="highlight">Research Team</span></h2>
+            <p>The brilliant minds behind this data-driven analysis project.</p>
+        </div>
+
+        <div class="team-grid">
+            <!-- Team Member 1 -->
+            <div class="team-card leader-card">
+                <div class="card-glow"></div>
+                <div class="member-avatar">
+                    <img src="https://ui-avatars.com/api/?name=Loveneesh+Mehra&background=f43f5e&color=fff&size=150&font-size=0.4"
+                        alt="Loveneesh Mehra">
+                    <div class="leader-badge"><i class="fa-solid fa-crown"></i> Team Leader</div>
+                </div>
+                <h3>Loveneesh Mehra</h3>
+                <p class="role">Project Manager & Data Analyst</p>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-card">
+                <div class="card-glow"></div>
+                <div class="member-avatar">
+                    <img src="https://ui-avatars.com/api/?name=Lovish&background=1e293b&color=fff&size=150"
+                        alt="Lovish">
+                </div>
+                <h3>Lovish</h3>
+                <p class="role">Data Scientist</p>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-card">
+                <div class="card-glow"></div>
+                <div class="member-avatar">
+                    <img src="https://ui-avatars.com/api/?name=Manik&background=1e293b&color=fff&size=150" alt="Manik">
+                </div>
+                <h3>Manik</h3>
+                <p class="role">Visualization Expert</p>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-card">
+                <div class="card-glow"></div>
+                <div class="member-avatar">
+                    <img src="https://ui-avatars.com/api/?name=Manish+Kumar&background=1e293b&color=fff&size=150"
+                        alt="Manish Kumar">
+                </div>
+                <h3>Manish Kumar</h3>
+                <p class="role">Data Engineer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-heart-pulse"></i> PulseAnalytics
+            </div>
+            <p>&copy; 2026 Heart Disease Risk Analysis Project. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
